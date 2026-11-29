@@ -9,7 +9,19 @@
     "geom:bbox":"-14.35107,-7.94928,-14.35107,-7.94928",
     "geom:latitude":-7.94928,
     "geom:longitude":-14.35107,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"The Residency",
+    "gn:country_code":"SH",
+    "gn:dem":640,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718716,
+    "gn:latitude":-7.94928,
+    "gn:longitude":-14.35107,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"The Residency",
     "gn:population":44,
+    "gn:timezone":"Atlantic/St_Helena",
     "iso:country":"SH",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677063 (Ascension), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718716: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718716"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895056975,
-    "wof:lastmodified":1795735233,
+    "wof:lastmodified":1795933122,
     "wof:name":"The Residency",
     "wof:parent_id":85677063,
     "wof:placetype":"locality",

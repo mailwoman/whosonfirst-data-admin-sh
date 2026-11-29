@@ -9,7 +9,19 @@
     "geom:bbox":"-5.74667,-15.97925,-5.74667,-15.97925",
     "geom:latitude":-15.97925,
     "geom:longitude":-5.74667,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Blue Hill",
+    "gn:country_code":"SH",
+    "gn:dem":340,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718712,
+    "gn:latitude":-15.97925,
+    "gn:longitude":-5.74667,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Blue Hill",
     "gn:population":174,
+    "gn:timezone":"Atlantic/St_Helena",
     "iso:country":"SH",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85677067 (Saint Helena), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718712: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718712"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895056971,
-    "wof:lastmodified":1795735233,
+    "wof:lastmodified":1795933122,
     "wof:name":"Blue Hill",
     "wof:parent_id":85677067,
     "wof:placetype":"locality",
